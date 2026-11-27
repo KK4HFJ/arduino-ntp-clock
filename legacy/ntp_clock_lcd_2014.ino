@@ -4,7 +4,7 @@
 //sample code originated at http://www.openreefs.com/ntpServer
 
 
-//modified by Steve Spence, http://arduinotronics.blogspot.com
+//modified by Steve Spence, https://kk4hfj.com/
 
 
 
